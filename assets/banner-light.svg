@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 306" role="img" aria-labelledby="t d">
+<title id="t">Create a Pitch Deck</title><desc id="d">An editorial system for creating investor presentations.</desc>
+<rect width="900" height="306" fill="#F8F7F3"/><g font-family="Arial, Helvetica, sans-serif" fill="#152822">
+<rect x="36" y="31" width="24" height="24" rx="2" fill="none" stroke="#176154" stroke-width="2"/><path d="M42 47V41M48 47V37M54 47V34" stroke="#176154" stroke-width="2.5" stroke-linecap="square"/>
+<text x="70" y="50" font-size="21" font-weight="700" letter-spacing="-.5">Create a Pitch Deck</text>
+<text x="864" y="47" font-size="11" letter-spacing="1.5" text-anchor="end" fill="#53675F">INVESTOR PRESENTATIONS</text>
+<path d="M36 70H864" stroke="#CCD5CD"/>
+<text x="36" y="130" font-size="15" letter-spacing="1.8" fill="#176154">BUSINESS BEFORE SLIDES</text>
+<text x="36" y="184" font-size="45" letter-spacing="-1.8">Start with the business.</text>
+<text x="36" y="235" font-size="45" font-weight="700" letter-spacing="-1.8">Build the presentation.</text>
+<text x="36" y="275" font-size="16" fill="#53675F">Evidence, financial reasoning and editorial design.</text>
+<g transform="translate(681 101)" stroke="#CCD5CD" fill="#F8F7F3"><rect x="12" y="0" width="160" height="104" rx="2"/><rect x="0" y="12" width="160" height="104" rx="2"/><rect x="-12" y="24" width="160" height="104" rx="2" stroke="#176154" stroke-width="1.5"/><path d="M3 43H121M3 52H78" stroke="#53675F" stroke-width="2"/><path d="M4 109H129" stroke="#CCD5CD"/><rect x="14" y="92" width="20" height="17" fill="#176154" stroke="none"/><rect x="45" y="79" width="20" height="30" fill="#176154" opacity=".65" stroke="none"/><rect x="76" y="65" width="20" height="44" fill="#176154" stroke="none"/></g>
+</g></svg>
