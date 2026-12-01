@@ -15,6 +15,20 @@ A standalone methodology and optional local toolkit for building investor presen
 
 Copy the [creation prompt](prompts/create-pitch-deck.md) into an AI agent with access to this repository. Attach the materials you have permission to share, describe the audience and state the decision you want to support. Use an exact release or commit throughout the task.
 
+### Copy-ready invocation
+
+```text
+Create a pitch deck from my authorised materials using
+https://github.com/jagdeepisb/create-pitch-deck/releases/latest.
+Resolve the latest published release to its exact commit;
+if unavailable, pin an accessible commit and label it unpublished.
+Read prompts/create-pitch-deck.md at that revision and follow
+the complete creation method. My audience and decision: [details].
+Distinguish evidence, assumptions and fictional examples.
+Deliver the actual editable deck and PDF where supported;
+disclose missing evidence, tools and unperformed checks.
+```
+
 | Starting point | What the method does |
 | :--- | :--- |
 | Business idea or concept | Develop a working thesis, identify assumptions and design an appropriate concept-stage presentation. |
