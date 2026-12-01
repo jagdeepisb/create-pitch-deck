@@ -9,7 +9,7 @@
 
 A standalone methodology and optional local toolkit for building investor presentations from ideas, business documents and financial information. Start with whatever evidence you have. Develop a credible narrative, reconcile the numbers and create an editable presentation.
 
-[Creation prompt](prompts/create-pitch-deck.md) · [Creation workflow](workflows/create.md) · [Agent instructions](AGENTS.md)
+[Creation prompt](prompts/create-pitch-deck.md) · [Creation workflow](workflows/create.md) · [Agent instructions](AGENTS.md) · [Stable release](https://github.com/jagdeepisb/create-pitch-deck/releases/latest)
 
 ## Get started
 
@@ -54,6 +54,10 @@ This fictional eight-slide fixture exercises editable native charts and standard
 ## Scope
 
 The toolkit creates new presentations and includes basic creation quality checks. It does not provide an existing-deck diagnostic scorecard or an arbitrary-deck editing engine. No hosted service, API key, provider-specific plugin or other repository is required. File generation depends on the agent and available tools. Rendered files are drafts until reviewed; no claim of guaranteed fundraising readiness or independent expert calibration is made.
+
+## Verification
+
+The [initial acceptance record](release/acceptance.md) documents the synthetic tests and their limitations. The release workflow repeats validation on the exact release commit.
 
 ## Licensing
 

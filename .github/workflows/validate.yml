@@ -27,3 +27,33 @@ jobs:
           name: fictional-creation-example
           path: output/
           retention-days: 7
+
+  publish-v010:
+    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.head_commit.message == 'Release Create a Pitch Deck v0.1.0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Publish authorized stable release while private
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          test "$(cat VERSION)" = "0.1.0"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(gh api "repos/$GH_REPO" --jq .private)" = "true"
+          if gh release view v0.1.0 >/dev/null 2>&1; then
+            test "$(gh api "repos/$GH_REPO/git/ref/tags/v0.1.0" --jq .object.sha)" = "$GITHUB_SHA"
+          else
+            gh release create v0.1.0 --target "$GITHUB_SHA" --title "Create a Pitch Deck v0.1.0" --notes-file release/v0.1.0.md --latest
+          fi
+          test "$(gh api "repos/$GH_REPO/git/ref/tags/v0.1.0" --jq .object.sha)" = "$GITHUB_SHA"
+          test "$(gh api "repos/$GH_REPO" --jq .private)" = "true"
+          gh release view v0.1.0 --json tagName,isDraft,isPrerelease,url
