@@ -1,7 +1,8 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" alt="Create a Pitch Deck: Start with the business. Build the presentation." width="900">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img src="assets/banner-light.svg" alt="Create a Pitch Deck" width="900">
   </picture>
 </p>
 
@@ -38,12 +39,7 @@ disclose missing evidence, tools and unperformed checks.
 
 ## Method
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
-    <img src="assets/workflow-light.svg" alt="Understand, establish, structure, produce, review." width="900">
-  </picture>
-</p>
+
 
 | Area | Reference |
 | :--- | :--- |
@@ -78,3 +74,7 @@ The [initial acceptance record](release/acceptance.md) documents the synthetic t
 [MIT code license](LICENSE) · [CC BY 4.0 methodology and attribution](NOTICE.md) · [Release requirements](RELEASE.md)
 
 Do not publish confidential inputs in repository issues, pull requests or CI.
+
+---
+
+**eqwitty.** · [tryeqwitty.com](https://tryeqwitty.com)
